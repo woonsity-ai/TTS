@@ -1,2 +1,3 @@
--- Initial Add wOOw production schema is managed by prisma/schema.prisma.
--- Run `npx prisma migrate dev --name init` against PostgreSQL to generate provider-specific DDL.
+-- Baseline migration placeholder for the current Prisma schema.
+-- Generate production DDL with `npx prisma migrate dev --name init` after DATABASE_URL points to PostgreSQL.
+-- This file intentionally creates no objects until the schema is stabilized by the implementation phases.
