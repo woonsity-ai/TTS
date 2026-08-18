@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function Home(){return <main className="main"><section className="card"><span className="badge">Production SaaS foundation</span><h1>Add wOOw</h1><p>An all-in-one business communication, CRM, chatbot, WhatsApp Business and Instagram automation platform.</p><p><Link className="button" href="/signup">Create account</Link> <Link href="/login">Login</Link></p></section></main>}
