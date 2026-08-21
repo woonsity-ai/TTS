@@ -1,0 +1,2 @@
+import { Shell } from '@/components/Shell';
+export default function ConversationPage({ params }: { params: { conversationId: string } }){return <Shell><section className="three"><div className="card"><h2>Conversations</h2></div><div className="card"><h1>Conversation {params.conversationId}</h1><p>Messages, statuses, notes, assignment, tags, templates, media and handoff are resolved from PostgreSQL by workspaceId.</p></div><div className="card"><h2>Customer profile</h2></div></section></Shell>}

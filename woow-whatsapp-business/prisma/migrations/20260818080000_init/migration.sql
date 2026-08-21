@@ -1,0 +1,3 @@
+-- Baseline migration placeholder for the current Prisma schema.
+-- Generate production DDL with `npx prisma migrate dev --name init` after DATABASE_URL points to PostgreSQL.
+-- This file intentionally creates no objects until the schema is stabilized by the implementation phases.
